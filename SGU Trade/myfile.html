@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+       <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+     <style>
+        .hero-slider,
+.hero-slide {
+  height: 100vh; /* Full screen height */
+}
+
+.hero-slide {
+  background-size: cover;       /* Fill without distortion */
+  background-position: center;  /* Keep image centered */
+  background-repeat: no-repeat;
+  position: relative;
+}
+.hero-slide {
+  background-size: cover;
+  background-position: center;
+}
+
+@media (max-width: 768px) {
+  .hero-slide {
+    background-size: contain;
+    background-color: #000; /* optional */
+  }
+}
+.hero-slider {
+  width: 100%;
+}
+
+.hero-slide {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  padding-left: 8%;
+  position: relative;
+}
+
+.hero-slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+
+.hero-text {
+  position: relative;
+  color: #fff;
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero-slide {
+    min-height: 70vh;
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+}
+
+
+     </style>
+</head>
+<body>
+     <div id="heroCarousel" class="carousel slide hero-slider" data-bs-ride="carousel">
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active hero-slide"
+                style="background-image:url('https://i.pinimg.com/736x/1c/3f/c3/1c3fc339567a6c3904cb9b441ec087a5.jpg');">
+                <div class="hero-text">
+                    <h1>We serve trusted nutrition to help you live better</h1>
+                    <p>Our focus is delivering clean, reliable nutrition so you can feel better, live better, and
+                        perform at your best.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item hero-slide"
+                style="background-image:url('https://i.pinimg.com/1200x/dc/36/23/dc36230c71873f1285a011d9d853c84a.jpg');">
+                <div class="hero-text">
+                    <h1>Better ingredients, Better health</h1>
+                    <p>Your better life begins with trusted, quality nutrition.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item hero-slide"
+                style="background-image:url('https://i.pinimg.com/736x/e3/88/0d/e3880deb20ce907a47d99e0cbd606a01.jpg');">
+                <div class="hero-text">
+                    <h1>Your daily dose of trust and quality.</h1>
+                    <p>Pure, trusted nutrition to help you live stronger and better</p>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+
+    <div id="heroCarousel" class="carousel slide hero-slider" data-bs-ride="carousel">
+
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <div class="hero-slide" style="background-image: url('https://i.pinimg.com/736x/1c/3f/c3/1c3fc339567a6c3904cb9b441ec087a5.jpg');">
+        <div class="hero-text">
+          <h1>We serve trusted nutrition</h1>
+          <p>Clean, reliable nutrition to help you live better.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="hero-slide" style="background-image: url('https://i.pinimg.com/1200x/dc/36/23/dc36230c71873f1285a011d9d853c84a.jpg');">
+        <div class="hero-text">
+          <h1>Better ingredients, better health</h1>
+          <p>Your better life begins with trusted nutrition.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="hero-slide" style="background-image: url('https://i.pinimg.com/736x/e3/88/0d/e3880deb20ce907a47d99e0cbd606a01.jpg');">
+        <div class="hero-text">
+          <h1>Your daily dose of trust</h1>
+          <p>Pure nutrition for a stronger life.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+  <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script> -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
